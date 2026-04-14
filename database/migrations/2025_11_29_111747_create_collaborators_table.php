@@ -1,0 +1,27 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration {
+    public function up()
+    {
+        Schema::create('collaborators', function (Blueprint $table) {
+            $table->id();
+            $table->string('name');
+            $table->string('role')->nullable();
+            $table->string('city')->nullable();
+            $table->string('photo')->nullable();
+            $table->unsignedInteger('followers')->default(0);
+            $table->unsignedInteger('products')->default(0);
+            $table->text('bio')->nullable();
+            $table->timestamps();
+        });
+    }
+
+    public function down()
+    {
+        Schema::dropIfExists('collaborators');
+    }
+};

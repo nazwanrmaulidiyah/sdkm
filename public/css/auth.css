@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    background: linear-gradient(to right, #cbb5b5, #e5e4e4);
+}
+
+.navbar {
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    font-size: 22px;
+    color: #552424;
+}
+
+.logo {
+    width: 120px;
+}
+
+.icons span {
+    font-size: 28px;
+    margin-left: 20px;
+}
+
+.container {
+    display: flex;
+    padding: 30px 60px;
+}
+
+.left {
+    width: 50%;
+}
+
+.mascot {
+    width: 100%;
+}
+
+.right {
+    width: 50%;
+    padding-top: 60px;
+}
+
+.right h2 {
+    text-align: center;
+    color: #542323;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    margin: auto;
+}
+
+label {
+    margin-top: 15px;
+    color: #542323;
+}
+
+input {
+    height: 45px;
+    border-radius: 25px;
+    border: 1px solid #a36c6c;
+    padding: 0 15px;
+    margin-top: 5px;
+}
+
+button {
+    height: 45px;
+    margin-top: 25px;
+    border-radius: 25px;
+    background: #652a24;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.social-login {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.social-login img {
+    width: 35px;
+    margin: 0 10px;
+}
+
+p {
+    margin-top: 15px;
+    text-align: center;
+}
